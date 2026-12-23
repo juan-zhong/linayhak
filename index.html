@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>安远话十讲 · 钟娟</title>
+    <meta name="description" content="安远话十讲：用普通话讲授的安远话语言学线上课，每两周一次。课程信息、腾讯会议、十讲内容和时间。">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Page-specific styles (shared typography lives in styles.css) */
+        /* Chinese text: LXGW WenKai subset with only the characters on this page, so every visitor sees the same font (OFL, see fonts/). Regenerate when new text is added. */
+        @font-face { font-family: 'LXGW WenKai AY'; src: url('fonts/lxgw-wenkai-linayhak.woff2') format('woff2'); font-display: swap; }
+        :root { --font: Optima, 'LXGW WenKai AY', serif; --font-zh: 'LXGW WenKai AY', serif; }
+
+        /* Greys: every text grey meets WCAG AA (4.5:1) on white; hierarchy comes from size, not lightness */
+        header { padding: 44px 20px 52px; }
+        header h1 { letter-spacing: 0.16em; }
+        header .meta { margin-top: 12px; text-transform: none; color: #6f6f6f; }
+        .page-nav { padding: 6px 12px 0; }
+        .page-nav a { display: inline-block; padding: 12px 10px; margin: 0; letter-spacing: 0.2em; }
+
+        h2 { margin-bottom: 36px; }
+        h2 + .note { margin: -24px 0 32px; }
+        main p { margin-bottom: 0; }
+        .note { font-size: 15px; color: #6f6f6f; }
+
+        /* Label/value rows (近期, 课程信息) */
+        .info { display: grid; grid-template-columns: 4.6em minmax(0, 1fr); gap: 18px 16px; }
+        .info dt { font-size: 14px; color: #6f6f6f; letter-spacing: 0.12em; padding-top: 3px; }
+        .info dd { font-size: 17px; color: #444; line-height: 1.85; font-weight: 300; }
+        .info dd .sub { display: block; font-size: 15px; color: #6f6f6f; }
+
+        /* Meeting and calendar actions */
+        .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-top: 12px; }
+        .join { display: inline-flex; align-items: center; min-height: 42px; padding: 0 18px; background: #333; color: #fff; border-radius: 2px; font-size: 15px; letter-spacing: 0.15em; }
+        .join:hover { background: #555; color: #fff; }
+        .num { font-size: 15px; color: #444; white-space: nowrap; }
+        .lnk { border-bottom: 1px solid #ccc; }
+        .btn { font: inherit; font-size: 13px; letter-spacing: 0.1em; color: #333; background: #fff; border: 1px solid #bbb; border-radius: 2px; padding: 0 12px; min-height: 40px; cursor: pointer; }
+        .btn:hover { border-color: #333; }
+
+        footer p { color: #6f6f6f; }
+        footer .license { color: #6f6f6f; }
+        .to-top { color: #555; border-color: #bbb; }
+    </style>
+</head>
+<body>
+
+    <nav class="page-nav">
+        <a href="#info">信息</a><a href="#lectures">内容</a><a href="#about">关于</a>
+    </nav>
+
+    <header>
+        <h1>安远话十讲</h1>
+        <h3 class="meta">2026年12月—2027年4月 · 线上腾讯会议</h3>
+    </header>
+
+    <main>
+
+        <style>
+            #now { padding-top: 40px; padding-bottom: 44px; }
+            #now .info dd { color: #222; }
+            #now .info dd .sub { color: #555; }
+            #now .tz { font-size: 14px; color: #6f6f6f; letter-spacing: 0.1em; margin-right: 6px; }
+            #now a.sub { color: #555; text-decoration: underline; text-decoration-color: #ccc; text-underline-offset: 4px; }
+            #now .acts { margin-top: 0; }
+        </style>
+        <!-- 近期: filled from the lecture dates below; hidden without script or after the last lecture -->
+        <section id="now" class="content-section" hidden>
+            <dl class="info">
+                <dt id="nextLabel">下次课</dt>
+                <dd id="nextVal"></dd>
+                <dt>会议</dt>
+                <dd><span class="acts"><a class="join" href="https://meeting.tencent.com/dm/DksUWmLIHSB1" target="_blank">进入会议</a><span class="num">会议号 314-7501-9253</span></span></dd>
+            </dl>
+        </section>
+
+        <section id="info" class="content-section">
+            <h2>课程信息</h2>
+            <dl class="info">
+                <dt>教学目标</dt>
+                <dd>了解安远话的语言学特征</dd>
+                <dt>教学语言</dt>
+                <dd>普通话为主</dd>
+                <dt>教学方式</dt>
+                <dd>分析一手数据，讲授加讨论</dd>
+                <dt>上课时间</dt>
+                <dd>每两周一次，一次90min，每周一或三美东时间晚8-9:30pm<span class="sub">2026/12/23–2027/4/28</span></dd>
+                <dt>腾讯会议</dt>
+                <dd>
+                    <span class="acts" style="margin-top:0">
+                        <a class="join" href="https://meeting.tencent.com/dm/DksUWmLIHSB1" target="_blank">进入会议</a>
+                        <span class="num">会议号 314-7501-9253</span>
+                        <button class="btn" type="button" data-copy="314-7501-9253" hidden>复制</button>
+                    </span>
+                </dd>
+                <dt>日历</dt>
+                <dd>
+                    <span class="acts" style="margin-top:0">
+                        <a class="lnk" href="webcal://p54-caldav.icloud.com/published/2/MTEzODIwMDE0NDExMzgyMMFgVCDCDaKoMtNCKBn1Ehd-mOkZjurnM12hgtmYjEfHt3yuNuePnwWT4FD-sheTyOvUwVLtlF52rFVYaLL1WTA">苹果或Outlook日历</a>
+                        <button class="btn" type="button" data-copy="webcal://p54-caldav.icloud.com/published/2/MTEzODIwMDE0NDExMzgyMMFgVCDCDaKoMtNCKBn1Ehd-mOkZjurnM12hgtmYjEfHt3yuNuePnwWT4FD-sheTyOvUwVLtlF52rFVYaLL1WTA" hidden>复制链接</button>
+                    </span>
+                </dd>
+            </dl>
+        </section>
+
+        <style>
+            .lec { margin: 0 0 34px; padding-left: 14px; border-left: 2px solid #e0e0e0; }
+            .lec.now { border-left-color: #333; }
+            .lec h4 { font-size: 17px; font-weight: 400; color: #222; letter-spacing: 0.05em; margin: 0 0 6px; }
+            .lec h4 .n { font-size: 14px; color: #6f6f6f; letter-spacing: 0.1em; margin-right: 0.8em; }
+            .lec.now h4::after { content: '下次课'; font-size: 12px; letter-spacing: 0.1em; color: #fff; background: #333; border-radius: 2px; padding: 1px 6px; margin-left: 10px; vertical-align: 2px; }
+            .lec.now.live h4::after { content: '正在上课'; }
+            .ses { display: grid; grid-template-columns: 6em minmax(0, 1fr); gap: 0 10px; font-size: 15px; color: #444; line-height: 1.9; }
+            .ses .d { color: #6f6f6f; white-space: nowrap; }
+            .ses.past { color: #6f6f6f; }
+            .lec .loc { font-size: 14px; color: #555; line-height: 1.9; }
+            .ses.past + .loc { color: #6f6f6f; }
+            .lec .x { font-size: 16px; color: #555; line-height: 1.8; font-weight: 300; margin-top: 2px; }
+        </style>
+        <!-- 每讲的 data-start 是美东时间的开始时间（含时差：3/14 起夏令时 -04:00），每讲 90 分钟；顶部“下次课”和每讲下面的“当地时间”都按它计算。 -->
+        <section id="lectures" class="content-section">
+            <h2>教学内容</h2>
+            <p class="note" id="lecNote">均为美东时间</p>
+
+            <div class="lec" id="l1">
+                <h4><span class="n">第一讲</span>导论</h4>
+                <div class="ses" data-start="2026-12-23T20:00:00-05:00"><span class="d">12/23 周三</span><span class="tm">晚 8:00–9:30</span></div>
+                <p class="x">安远话，客家话，汉语方言的关系</p>
+            </div>
+            <div class="lec" id="l2">
+                <h4><span class="n">第二讲</span>语篇材料讨论</h4>
+                <div class="ses" data-start="2027-01-04T20:00:00-05:00"><span class="d">1/4 周一</span><span class="tm">晚 8:00–9:30</span></div>
+                <p class="x">安远的一天；安远话的类型学特征</p>
+            </div>
+            <div class="lec" id="l3">
+                <h4><span class="n">第三讲</span>语音1：声调与变调</h4>
+                <div class="ses" data-start="2027-01-20T20:00:00-05:00"><span class="d">1/20 周三</span><span class="tm">晚 8:00–9:30</span></div>
+                <p class="x">五个基本调和各种变调</p>
+            </div>
+            <div class="lec" id="l4">
+                <h4><span class="n">第四讲</span>语音2：元音，辅音，音节</h4>
+                <div class="ses" data-start="2027-02-03T20:00:00-05:00"><span class="d">2/3 周三</span><span class="tm">晚 8:00–9:30</span></div>
+                <p class="x">尤其是鼻化元音和音节鼻音</p>
+            </div>
+            <div class="lec" id="l5">
+                <h4><span class="n">第五讲</span>基本词汇</h4>
+                <div class="ses" data-start="2027-02-17T20:00:00-05:00"><span class="d">2/17 周三</span><span class="tm">晚 8:00–9:30</span></div>
+                <p class="x">代词、数词、时间词、自然地理词、身体部位词、吃喝拉撒睡词、骂人的词等</p>
+            </div>
+            <div class="lec" id="l6">
+                <h4><span class="n">第六讲</span>构词法</h4>
+                <div class="ses" data-start="2027-03-03T20:00:00-05:00"><span class="d">3/3 周三</span><span class="tm">晚 8:00–9:30</span></div>
+                <p class="x">屈折重叠和复合；尤其是重叠构词</p>
+            </div>
+            <div class="lec" id="l7">
+                <h4><span class="n">第七讲</span>基本句型</h4>
+                <div class="ses" data-start="2027-03-17T20:00:00-04:00"><span class="d">3/17 周三</span><span class="tm">晚 8:00–9:30</span></div>
+                <p class="x">疑问句、肯定句、否定句、祈使句、陈述句、反问句</p>
+            </div>
+            <div class="lec" id="l8">
+                <h4><span class="n">第八讲</span>句法</h4>
+                <div class="ses" data-start="2027-03-31T20:00:00-04:00"><span class="d">3/31 周三</span><span class="tm">晚 8:00–9:30</span></div>
+                <p class="x">名词量词动词形容词副词短语，语序，否定，单句，复句</p>
+            </div>
+            <div class="lec" id="l9">
+                <h4><span class="n">第九讲</span>语义</h4>
+                <div class="ses" data-start="2027-04-14T20:00:00-04:00"><span class="d">4/14 周三</span><span class="tm">晚 8:00–9:30</span></div>
+                <p class="x">形容词和副词的感情色彩</p>
+            </div>
+            <div class="lec" id="l10">
+                <h4><span class="n">第十讲</span>语用</h4>
+                <div class="ses" data-start="2027-04-28T20:00:00-04:00"><span class="d">4/28 周三</span><span class="tm">晚 8:00–9:30</span></div>
+                <p class="x">礼貌用语咒骂用语等</p>
+            </div>
+        </section>
+
+        <style>
+            .entry { margin: 0 0 30px; padding-left: 14px; border-left: 2px solid #e0e0e0; }
+            .entry .entry-title { font-size: 17px; font-weight: 400; color: #222; }
+            .entry .entry-links { font-size: 14px; color: #555; line-height: 1.9; margin-top: 2px; }
+            .entry-title a, .entry-links a { border-bottom: 1px solid #ccc; }
+        </style>
+        <section id="about" class="content-section">
+            <h2>关于</h2>
+            <div class="entry">
+                <p class="entry-title"><a href="https://juan-zhong.github.io/me/">钟娟</a></p>
+                <p class="entry-links">我的教学背景 · <a href="https://juan-zhong.github.io/teachtolearn/#about">教学相长</a></p>
+            </div>
+        </section>
+
+    </main>
+
+    <a href="#" class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</a>
+    <footer>
+        <p>安远话十讲 · <a href="https://juan-zhong.github.io/me/">钟娟</a></p>
+        <p class="license">教学材料 © 2026 钟娟，除另有说明外采用<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans" target="_blank">知识共享署名 4.0 国际许可协议</a>；网站设计与代码保留所有权利。</p>
+    </footer>
+
+    <script>
+        (function () {
+            var b = document.getElementById('toTop');
+            function f() { b.classList.toggle('show', window.scrollY > 600); }
+            window.addEventListener('scroll', f, { passive: true }); f();
+            b.addEventListener('click', function (e) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+        })();
+
+        /* 复制 buttons: clipboard where allowed, otherwise a hidden textarea (older in-app browsers) */
+        (function () {
+            [].slice.call(document.querySelectorAll('[data-copy]')).forEach(function (btn) {
+                btn.hidden = false;
+                var label = btn.textContent;
+                btn.addEventListener('click', function () {
+                    var text = btn.getAttribute('data-copy');
+                    function done() { btn.textContent = '已复制'; setTimeout(function () { btn.textContent = label; }, 1600); }
+                    function fallback() {
+                        var t = document.createElement('textarea');
+                        t.value = text; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+                        document.body.appendChild(t); t.select();
+                        var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+                        document.body.removeChild(t);
+                        if (ok) done(); else btn.textContent = '请长按手动复制';
+                    }
+                    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback);
+                    else fallback();
+                });
+            });
+        })();
+
+        /* 当地时间 and 近期: worked out from each lecture's US Eastern start (data-start, with its offset).
+           Lectures last 90 minutes; ?now=2027-01-05T12:00:00-05:00 previews another date. */
+        (function () {
+            var q = /[?&]now=([^&]+)/.exec(location.search);
+            var now = q ? new Date(decodeURIComponent(q[1])).getTime() : Date.now();
+            if (isNaN(now)) now = Date.now();
+            var DUR = 90 * 60 * 1000;
+            var W = '日一二三四五六';
+            function period(h) { return h < 6 ? '凌晨' : h < 12 ? '上午' : h < 13 ? '中午' : h < 18 ? '下午' : '晚上'; }
+            function hm(d) { var h = d.getHours(); if (h > 12) h -= 12; return h + ':' + ('0' + d.getMinutes()).slice(-2); } /* 凌晨 0:00, 中午 12:00, 下午 1:00 */
+            /* the viewer's own time for a lecture, or null when their clock matches US Eastern on that date */
+            function localTime(iso) {
+                var m = /([+-])(\d\d):(\d\d)$/.exec(iso);
+                if (!m) return null;
+                var start = new Date(iso), end = new Date(start.getTime() + DUR);
+                var et = (m[1] === '-' ? 1 : -1) * (parseInt(m[2], 10) * 60 + parseInt(m[3], 10));
+                if (start.getTimezoneOffset() === et) return null;
+                return '当地时间　' + (start.getMonth() + 1) + '/' + start.getDate() + ' 周' + W[start.getDay()] + '　' + period(start.getHours()) + ' ' + hm(start) + '–' + hm(end);
+            }
+
+            var ses = [].slice.call(document.querySelectorAll('.lec .ses[data-start]'));
+            var next = null, shown = 0;
+            ses.forEach(function (s) {
+                var iso = s.getAttribute('data-start');
+                if (new Date(iso).getTime() + DUR <= now) s.classList.add('past');
+                else if (!next) next = s;
+                var lt = localTime(iso);
+                if (lt) {
+                    var p = document.createElement('p'); p.className = 'loc'; p.textContent = lt;
+                    s.parentNode.insertBefore(p, s.nextSibling); shown++;
+                }
+            });
+            if (shown) document.getElementById('lecNote').textContent = '以美东时间为准，当地时间按设备时区自动换算';
+            if (!next) return;
+
+            var iso = next.getAttribute('data-start');
+            var lec = next.closest('.lec');
+            var live = new Date(iso).getTime() <= now;
+            lec.classList.add('now');
+            if (live) lec.classList.add('live');
+            document.getElementById('nextLabel').textContent = live ? '正在上课' : '下次课';
+
+            var dd = document.getElementById('nextVal');
+            dd.textContent = next.querySelector('.d').textContent + '　';
+            var tz = document.createElement('span'); tz.className = 'tz'; tz.textContent = '美东';
+            dd.appendChild(tz);
+            dd.appendChild(document.createTextNode(next.querySelector('.tm').textContent));
+            var lt = localTime(iso);
+            if (lt) { var loc = document.createElement('span'); loc.className = 'sub'; loc.textContent = lt; dd.appendChild(loc); }
+
+            var link = document.createElement('a'); link.className = 'sub'; link.href = '#' + lec.id;
+            link.textContent = lec.querySelector('h4').textContent.replace(/^(第.+?讲)/, '$1 ');
+            dd.appendChild(link);
+            document.getElementById('now').hidden = false;
+        })();
+    </script>
+</body>
+</html>
